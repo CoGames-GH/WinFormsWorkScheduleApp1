@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\work_screen\\source\\WorkScheduleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|d:\\work_screen\\source\\workscheduleapp1\\workscheduleapp\\vacationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|solutionrelative:workscheduleapp\\vacationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\ExelExportForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|solutionrelative:WorkScheduleApp\\ExelExportForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\SettingsForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|solutionrelative:WorkScheduleApp\\SettingsForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\AdminPanelForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|solutionrelative:WorkScheduleApp\\AdminPanelForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|D:\\work_screen\\source\\WorkScheduleApp1\\workscheduleapp\\calendarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|solutionrelative:workscheduleapp\\calendarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\SignInForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|solutionrelative:WorkScheduleApp\\SignInForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|D:\\work_screen\\source\\WorkScheduleApp1\\workscheduleapp\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|solutionrelative:workscheduleapp\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|D:\\work_screen\\source\\WorkScheduleApp1\\workscheduleapp\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F22FA5A-09F9-4046-B485-1130B1D2F35B}|WorkScheduleApp\\WorkScheduleApp.csproj|solutionrelative:workscheduleapp\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 106,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Global.cs",
+              "DocumentMoniker": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\Global.cs",
+              "RelativeDocumentMoniker": "WorkScheduleApp\\Global.cs",
+              "ToolTip": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\Global.cs",
+              "RelativeToolTip": "WorkScheduleApp\\Global.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T07:07:02.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\Employee.cs",
+              "RelativeDocumentMoniker": "WorkScheduleApp\\Employee.cs",
+              "ToolTip": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\Employee.cs",
+              "RelativeToolTip": "WorkScheduleApp\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T03:13:29.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SignInForm.cs",
+              "DocumentMoniker": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\SignInForm.cs",
+              "RelativeDocumentMoniker": "WorkScheduleApp\\SignInForm.cs",
+              "ToolTip": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\SignInForm.cs",
+              "RelativeToolTip": "WorkScheduleApp\\SignInForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T07:00:58.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CalendarForm.cs",
+              "DocumentMoniker": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\CalendarForm.cs",
+              "RelativeDocumentMoniker": "WorkScheduleApp\\CalendarForm.cs",
+              "ToolTip": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\CalendarForm.cs",
+              "RelativeToolTip": "WorkScheduleApp\\CalendarForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T03:14:03.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminPanelForm.cs",
+              "DocumentMoniker": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\AdminPanelForm.cs",
+              "RelativeDocumentMoniker": "WorkScheduleApp\\AdminPanelForm.cs",
+              "ToolTip": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\AdminPanelForm.cs",
+              "RelativeToolTip": "WorkScheduleApp\\AdminPanelForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:52:16.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SettingsForm.cs",
+              "DocumentMoniker": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\SettingsForm.cs",
+              "RelativeDocumentMoniker": "WorkScheduleApp\\SettingsForm.cs",
+              "ToolTip": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\SettingsForm.cs",
+              "RelativeToolTip": "WorkScheduleApp\\SettingsForm.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:57:39.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExelExportForm.cs",
+              "DocumentMoniker": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\ExelExportForm.cs",
+              "RelativeDocumentMoniker": "WorkScheduleApp\\ExelExportForm.cs",
+              "ToolTip": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\ExelExportForm.cs",
+              "RelativeToolTip": "WorkScheduleApp\\ExelExportForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T07:00:55.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VacationForm.cs",
+              "DocumentMoniker": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\VacationForm.cs",
+              "RelativeDocumentMoniker": "WorkScheduleApp\\VacationForm.cs",
+              "ToolTip": "D:\\work_screen\\source\\WorkScheduleApp1\\WorkScheduleApp\\VacationForm.cs",
+              "RelativeToolTip": "WorkScheduleApp\\VacationForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:13:03.884Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

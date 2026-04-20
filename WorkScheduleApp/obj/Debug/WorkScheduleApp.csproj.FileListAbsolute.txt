@@ -1,0 +1,378 @@
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.AssemblyReference.cache
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.Properties.Resources.resources
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.GenerateResource.cache
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.CoreCompileInputs.cache
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.SignInForm.resources
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe.config
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.pdb
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.pdb
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe.config
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.AdminPanelForm.resources
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.CalendarForm.resources
+C:\Users\kiril\source\repos\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.SettingsForm.resources
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.AdminPanelForm.resources
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.CalendarForm.resources
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.Properties.Resources.resources
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.SettingsForm.resources
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.SignInForm.resources
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.GenerateResource.cache
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.pdb
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe.config
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe.manifest
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.application
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.pdb
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe.manifest
+C:\Users\Administrator\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.application
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe.config
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe.manifest
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.application
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.pdb
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.AssemblyReference.cache
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe.config
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.AdminPanelForm.resources
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.CalendarForm.resources
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.Properties.Resources.resources
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.SettingsForm.resources
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.SignInForm.resources
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.GenerateResource.cache
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.CoreCompileInputs.cache
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe.manifest
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.application
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.pdb
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.Fonts.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Buffers.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Memory.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Numerics.Vectors.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.Fonts.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Buffers.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Memory.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Numerics.Vectors.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.CoreForm.resources
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkSche.C4F2F823.Up2Date
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.AssemblyReference.cache
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe.config
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.AdminPanelForm.resources
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.CalendarForm.resources
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.CoreForm.resources
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.Properties.Resources.resources
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.SettingsForm.resources
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.SignInForm.resources
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.GenerateResource.cache
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.CoreCompileInputs.cache
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.pdb
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe.config
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe.manifest
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.application
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.pdb
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\BouncyCastle.Cryptography.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Enums.NET.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ExtendedNumerics.BigDecimal.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ICSharpCode.SharpZipLib.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MathNet.Numerics.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.Core.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OOXML.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXml4Net.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXmlFormats.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NSax.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.Fonts.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.ImageSharp.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Buffers.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Memory.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Numerics.Vectors.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Security.Cryptography.Xml.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Text.Encoding.CodePages.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ZString.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\BouncyCastle.Cryptography.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Enums.NET.pdb
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Enums.NET.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ExtendedNumerics.BigDecimal.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ICSharpCode.SharpZipLib.pdb
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ICSharpCode.SharpZipLib.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MathNet.Numerics.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.Core.pdb
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.Core.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OOXML.pdb
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OOXML.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXml4Net.pdb
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXml4Net.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXmlFormats.pdb
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXmlFormats.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.Fonts.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.ImageSharp.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Buffers.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Memory.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Numerics.Vectors.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Security.Cryptography.Xml.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Text.Encoding.CodePages.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ZString.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe.manifest
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.application
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkSche.C4F2F823.Up2Date
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Google.Protobuf.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.Streams.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Hash.xxHash.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MySql.Data.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Configuration.ConfigurationManager.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.IO.Pipelines.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ZstdSharp.dll
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Google.Protobuf.pdb
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Google.Protobuf.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.Streams.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Hash.xxHash.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MySql.Data.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Configuration.ConfigurationManager.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.IO.Pipelines.xml
+H:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.ExcelExportForm.resources
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\BouncyCastle.Cryptography.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Enums.NET.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ExtendedNumerics.BigDecimal.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Google.Protobuf.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ICSharpCode.SharpZipLib.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Hash.xxHash.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MathNet.Numerics.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MySql.Data.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.Core.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OOXML.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXml4Net.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXmlFormats.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NSax.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.ImageSharp.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.IO.Pipelines.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Security.Cryptography.Xml.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Text.Encoding.CodePages.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ZstdSharp.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ZString.dll
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\BouncyCastle.Cryptography.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Enums.NET.pdb
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Enums.NET.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ExtendedNumerics.BigDecimal.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Google.Protobuf.pdb
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Google.Protobuf.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ICSharpCode.SharpZipLib.pdb
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ICSharpCode.SharpZipLib.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Hash.xxHash.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MathNet.Numerics.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MySql.Data.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.Core.pdb
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.Core.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OOXML.pdb
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OOXML.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXml4Net.pdb
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXml4Net.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXmlFormats.pdb
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXmlFormats.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.ImageSharp.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.IO.Pipelines.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Security.Cryptography.Xml.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Text.Encoding.CodePages.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ZString.xml
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.ExcelExportForm.resources
+D:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.VacationForm.resources
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe.config
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe.manifest
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.application
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.pdb
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\BouncyCastle.Cryptography.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Enums.NET.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ExtendedNumerics.BigDecimal.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Google.Protobuf.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ICSharpCode.SharpZipLib.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.Streams.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Hash.xxHash.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MathNet.Numerics.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MySql.Data.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.Core.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OOXML.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXml4Net.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXmlFormats.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NSax.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.Fonts.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.ImageSharp.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Buffers.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Configuration.ConfigurationManager.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.IO.Pipelines.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Memory.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Numerics.Vectors.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Security.Cryptography.Xml.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Text.Encoding.CodePages.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ZstdSharp.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ZString.dll
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\BouncyCastle.Cryptography.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Enums.NET.pdb
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Enums.NET.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ExtendedNumerics.BigDecimal.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Google.Protobuf.pdb
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Google.Protobuf.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ICSharpCode.SharpZipLib.pdb
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ICSharpCode.SharpZipLib.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.Streams.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Hash.xxHash.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MathNet.Numerics.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MySql.Data.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.Core.pdb
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.Core.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OOXML.pdb
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OOXML.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXml4Net.pdb
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXml4Net.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXmlFormats.pdb
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXmlFormats.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.Fonts.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.ImageSharp.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Buffers.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Configuration.ConfigurationManager.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.IO.Pipelines.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Memory.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Numerics.Vectors.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Security.Cryptography.Xml.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Text.Encoding.CodePages.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ZString.xml
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.AssemblyReference.cache
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe.config
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.AdminPanelForm.resources
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.CalendarForm.resources
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.CoreForm.resources
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.ExcelExportForm.resources
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.Properties.Resources.resources
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.SettingsForm.resources
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.SignInForm.resources
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.VacationForm.resources
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.GenerateResource.cache
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.CoreCompileInputs.cache
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe.manifest
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.application
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkSche.C4F2F823.Up2Date
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe
+E:\work screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.pdb
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe.config
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe.manifest
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.application
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.exe
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\WorkScheduleApp.pdb
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\BouncyCastle.Cryptography.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Enums.NET.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ExtendedNumerics.BigDecimal.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Google.Protobuf.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ICSharpCode.SharpZipLib.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Hash.xxHash.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MathNet.Numerics.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MySql.Data.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.Core.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OOXML.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXml4Net.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXmlFormats.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NSax.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.Fonts.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.ImageSharp.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Buffers.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.IO.Pipelines.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Memory.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Numerics.Vectors.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Security.Cryptography.Xml.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Text.Encoding.CodePages.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ZstdSharp.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ZString.dll
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\BouncyCastle.Cryptography.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Enums.NET.pdb
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Enums.NET.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ExtendedNumerics.BigDecimal.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Google.Protobuf.pdb
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Google.Protobuf.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ICSharpCode.SharpZipLib.pdb
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ICSharpCode.SharpZipLib.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\K4os.Hash.xxHash.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MathNet.Numerics.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\MySql.Data.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.Core.pdb
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.Core.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OOXML.pdb
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OOXML.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXml4Net.pdb
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXml4Net.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXmlFormats.pdb
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\NPOI.OpenXmlFormats.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.Fonts.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\SixLabors.ImageSharp.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Buffers.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.IO.Pipelines.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Memory.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Numerics.Vectors.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Security.Cryptography.Xml.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Text.Encoding.CodePages.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\bin\Debug\ZString.xml
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.AssemblyReference.cache
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe.config
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.AdminPanelForm.resources
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.CalendarForm.resources
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.CoreForm.resources
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.ExcelExportForm.resources
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.Properties.Resources.resources
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.SettingsForm.resources
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.SignInForm.resources
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.VacationForm.resources
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.GenerateResource.cache
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.csproj.CoreCompileInputs.cache
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe.manifest
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.application
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkSche.C4F2F823.Up2Date
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.exe
+D:\work_screen\source\WorkScheduleApp1\WorkScheduleApp\obj\Debug\WorkScheduleApp.pdb
